@@ -1,0 +1,18 @@
+RETRO STORE BR — pacote inicial
+
+ARQUIVOS
+- index.html: página da loja, adaptada para celular e navegador do PS4.
+
+COMO PUBLICAR GRATUITAMENTE NO GITHUB PAGES
+1. Crie ou entre na sua conta em https://github.com/
+2. Crie um repositório público chamado retro-store-br.
+3. Envie o arquivo index.html para a raiz do repositório.
+4. Abra Settings > Pages.
+5. Em Build and deployment, escolha Deploy from a branch.
+6. Escolha a branch main e a pasta /(root), depois clique Save.
+7. Aguarde a publicação. O GitHub mostrará o endereço público do site na própria tela do Pages.
+
+OBSERVAÇÕES
+- Eu preparei os arquivos, mas não publiquei na sua conta nem criei um endereço público: isso exige acesso/autorização na sua conta de hospedagem.
+- O catálogo aponta para páginas de projetos e autores; não hospeda ROMs comerciais.
+- Confira licença e compatibilidade de cada arquivo antes de baixar.

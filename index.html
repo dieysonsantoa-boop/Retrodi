@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Retro Store BR</title>
+<style>
+:root{--bg:#090b14;--panel:#141827;--muted:#aab1c5;--cyan:#36d9ff;--pink:#bd70ff;--line:#293149}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 15% 0,#1c2140 0,transparent 35%),var(--bg);color:#f5f7ff;font:16px Arial,sans-serif}
+header{padding:26px 5vw 18px;border-bottom:1px solid var(--line);background:#090b14dd}
+.brand{font-size:clamp(28px,5vw,44px);font-weight:900;letter-spacing:1px}.brand span{color:var(--cyan)}
+.sub{color:var(--muted);margin-top:7px}.wrap{max-width:1100px;margin:auto;padding:24px 5vw 50px}
+.hero{background:linear-gradient(120deg,#202b50,#301b4b);border:1px solid #414b70;border-radius:20px;padding:25px;margin:4px 0 22px}
+.hero h1{font-size:clamp(22px,4vw,34px);margin:0 0 8px}.hero p{color:#d3d9ed;line-height:1.5;margin:0}
+.controls{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}
+input,button{font:inherit;border-radius:12px;border:1px solid var(--line);padding:13px 15px}
+input{background:var(--panel);color:white;flex:1;min-width:210px}
+button{background:#20283e;color:white;cursor:pointer}button.active{background:var(--cyan);color:#07111a;font-weight:bold;border-color:var(--cyan)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(225px,1fr));gap:15px}
+.card{background:linear-gradient(160deg,#171e30,#101522);border:1px solid var(--line);border-radius:17px;overflow:hidden;display:flex;flex-direction:column;min-height:235px}
+.cover{height:112px;display:grid;place-items:center;font-size:42px;font-weight:900;letter-spacing:2px;background:linear-gradient(135deg,#163c5a,#4b2869)}
+.card:nth-child(3n+2) .cover{background:linear-gradient(135deg,#54304f,#1e4560)}
+.card:nth-child(3n) .cover{background:linear-gradient(135deg,#254d43,#35275e)}
+.info{padding:15px;display:flex;flex-direction:column;gap:8px;flex:1}
+.tag{font-size:11px;letter-spacing:1px;color:var(--cyan);font-weight:bold}
+h2{font-size:18px;margin:0}.desc{color:var(--muted);font-size:13px;line-height:1.45;flex:1}
+a.link{display:block;text-align:center;text-decoration:none;background:linear-gradient(90deg,var(--cyan),#8c8bff);color:#07111a;padding:11px;border-radius:10px;font-weight:bold}
+.notice{color:var(--muted);font-size:13px;line-height:1.55;margin-top:24px;border-top:1px solid var(--line);padding-top:18px}
+footer{text-align:center;color:#737d98;padding:20px;font-size:12px}
+@media(max-width:520px){.wrap{padding-top:16px}.hero{padding:19px}.controls button{flex:1}}
+</style>
+</head>
+<body>
+<header><div class="brand">RETRO <span>STORE BR</span></div><div class="sub">Seu catálogo retrô • PS1 e Super Nintendo</div></header>
+<main class="wrap">
+<section class="hero"><h1>Bem-vindo à sua loja retrô</h1><p>Encontre projetos homebrew, demos e jogos independentes feitos para consoles clássicos. Use a pesquisa ou escolha um console abaixo.</p></section>
+<div class="controls">
+<input id="search" type="search" placeholder="Pesquisar jogo ou projeto..." aria-label="Pesquisar">
+<button class="active" data-filter="Todos">Todos</button><button data-filter="PS1">PlayStation 1</button><button data-filter="SNES">Super Nintendo</button>
+</div>
+<section class="grid" id="catalog">
+<article class="card" data-console="PS1" data-name="catalogo psx homebrew jogos">
+<div class="cover">PS1</div><div class="info"><div class="tag">PLAYSTATION 1 • CATÁLOGO</div><h2>Catálogo PS1 Homebrew</h2><div class="desc">Lista de projetos independentes, demos e lançamentos para PlayStation original. Confira a página de cada criador para obter arquivos e instruções.</div><a class="link" href="https://www.psxhomebrewgames.com/p/homebrew-list.html" target="_blank" rel="noopener">ABRIR CATÁLOGO</a></div></article>
+<article class="card" data-console="PS1" data-name="snake jogo cobra psx">
+<div class="cover">SNAKE</div><div class="info"><div class="tag">PLAYSTATION 1 • HOMEbrew</div><h2>Snake V2</h2><div class="desc">Jogo independente de Snake desenvolvido para PS1. Acesse a página do desenvolvedor para conferir o download e os detalhes.</div><a class="link" href="https://masonbarrygames.com/snake" target="_blank" rel="noopener">VER DOWNLOAD DO AUTOR</a></div></article>
+<article class="card" data-console="SNES" data-name="colecao snes homebrew">
+<div class="cover">SNES</div><div class="info"><div class="tag">SUPER NINTENDO • COLEÇÃO</div><h2>SNES Homebrew Collection</h2><div class="desc">Coleção de jogos homebrew. O projeto informa quais ROMs podem ser distribuídas gratuitamente dentro das condições indicadas pelos autores.</div><a class="link" href="https://github.com/retrobrews/snes-games" target="_blank" rel="noopener">ABRIR COLEÇÃO</a></div></article>
+<article class="card" data-console="SNES" data-name="snes itch io jogos independentes">
+<div class="cover">16-BIT</div><div class="info"><div class="tag">SUPER NINTENDO • INDIE</div><h2>SNES Homebrew no itch.io</h2><div class="desc">Projetos independentes para SNES. Confira a licença e as opções de download de cada jogo na página do autor.</div><a class="link" href="https://itch.io/c/1537684/snes-homebrew" target="_blank" rel="noopener">EXPLORAR JOGOS</a></div></article>
+<article class="card" data-console="SNES" data-name="snes central demos homebrew">
+<div class="cover">RETRO</div><div class="info"><div class="tag">SUPER NINTENDO • ARQUIVO</div><h2>SNES Central</h2><div class="desc">Arquivo de jogos e demonstrações homebrew para Super Nintendo, com informações sobre os projetos.</div><a class="link" href="https://snescentral.com/homebrew.php" target="_blank" rel="noopener">CONSULTAR ARQUIVO</a></div></article>
+</section>
+<div class="notice"><b>Importante:</b> esta loja é um catálogo de links para páginas dos desenvolvedores e projetos. Ela não hospeda ROMs comerciais nem redistribui arquivos de terceiros. Antes de baixar, confira a licença, os termos do autor e a compatibilidade com seu emulador. Alguns jogos podem ser demos ou exigir conversão para o formato aceito pelo seu sistema.</div>
+</main>
+<footer>RETRO STORE BR • Catálogo independente, sem afiliação com Sony ou Nintendo.</footer>
+<script>
+const cards=[...document.querySelectorAll('.card')];let filter='Todos';
+function update(){const q=document.querySelector('#search').value.toLowerCase();cards.forEach(c=>{const ok=(filter==='Todos'||c.dataset.console===filter)&&c.dataset.name.includes(q);c.style.display=ok?'flex':'none'})}
+document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>{filter=b.dataset.filter;document.querySelectorAll('[data-filter]').forEach(x=>x.classList.toggle('active',x===b));update()}));
+document.querySelector('#search').addEventListener('input',update);
+</script>
+</body></html>
